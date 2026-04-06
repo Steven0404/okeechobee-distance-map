@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Okeechobee Distance Map</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- MapLibre GL JS stylesheet -->
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@latest/dist/maplibre-gl.css" />
+  <!-- Custom application styles -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Search bar -->
+  <div id="search-container">
+    <input type="text" id="search-input" placeholder="Search for a city or address" />
+    <button id="search-button">Search</button>
+  </div>
+
+  <!-- Map container -->
+  <div id="map"></div>
+
+  <!-- Distance information display -->
+  <div id="distance-info">Click on the map to measure distance from Okeechobee.</div>
+
+  <!-- MapLibre GL JS library -->
+  <script src="https://unpkg.com/maplibre-gl@latest/dist/maplibre-gl.js"></script>
+  <!-- Turf.js library for geospatial calculations -->
+  <script src="https://unpkg.com/@turf/turf@latest/turf.min.js"></script>
+  <!-- Custom application logic -->
+  <script src="app.js"></script>
+</body>
+
+</html>
